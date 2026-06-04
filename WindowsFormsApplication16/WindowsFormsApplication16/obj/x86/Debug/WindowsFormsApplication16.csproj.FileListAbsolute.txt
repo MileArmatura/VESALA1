@@ -1,0 +1,7 @@
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\bin\Debug\WindowsFormsApplication16.exe
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\bin\Debug\WindowsFormsApplication16.pdb
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\obj\x86\Debug\WindowsFormsApplication16.Properties.Resources.resources
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\obj\x86\Debug\WindowsFormsApplication16.csproj.GenerateResource.Cache
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\obj\x86\Debug\WindowsFormsApplication16.exe
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\obj\x86\Debug\WindowsFormsApplication16.pdb
+c:\users\ucenik-mat1-12\documents\visual studio 2010\Projects\WindowsFormsApplication16\WindowsFormsApplication16\obj\x86\Debug\WindowsFormsApplication16.Form1.resources
